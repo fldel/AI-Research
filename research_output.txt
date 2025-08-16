@@ -1,0 +1,8 @@
+--- Research Output ---
+Timestamp: 2025-08-16 20:29:23
+
+Topic: Katana S
+Summary: A katana (刀, かたな; lit. 'one-sided blade') is a Japanese sword characterized by its curved, single-edged blade, a circular or squared guard, and a grip that can accommodate two hands. The katana is traditionally used by the samurai of feudal Japan, and it is known for its sharpness and strength. 
+Sources: ["Wikipedia: Katana"]
+Tools Used: ["Wikipedia"]
+
